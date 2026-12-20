@@ -11,17 +11,17 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@clerk/backend": "^3.27.0",
+    "@clerk/backend": "^3.39.1",
     "hono": "^4.13.18",
     "htmlparser2": "^12.0.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261112.1",
-    "@types/node": "^26.6.6",
-    "jose": "^6.2.17",
+    "@cloudflare/workers-types": "^5.20261216.1",
+    "@types/node": "^26.6.12",
+    "jose": "^6.3.1",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0",
-    "wrangler": "^4.160.1"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.175.0"
   }
 }
